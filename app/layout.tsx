@@ -6,6 +6,7 @@ import "./site.css";
 import { MotionProvider } from "../components/site/motion-provider";
 import { SiteNav } from "./_components/site-nav";
 import { SiteFooter } from "./_components/site-footer";
+import { Analytics } from "@vercel/analytics/next";
 
 const geist = Geist({
   weight: "variable",
@@ -101,6 +102,7 @@ export default function RootLayout({
             <SiteFooter />
           </div>
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
